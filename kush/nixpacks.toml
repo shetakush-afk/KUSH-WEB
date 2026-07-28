@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ['python311']
+
+[phases.build]
+cmds = ['echo "Build succeeded"']
+
+[start]
+cmd = 'python server.py'
